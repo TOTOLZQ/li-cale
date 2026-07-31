@@ -23,11 +23,11 @@ li/cale/calendar.py   # Main calendar application / 主日历程序
 
 | Key / 按键 | Action / 功能 |
 |------------|---------------|
-| 180 | Previous month / 上一月 |
-| 183 | Next month / 下一月 |
-| 181 | Previous year / 上一年 |
-| 182 | Next year / 下一年 |
-| ESC | Return to today / 回到今天 |
+| Fn + ← | Previous month / 上一月 |
+| Fn + → | Next month / 下一月 |
+| Fn + ↑ | Previous year / 上一年 |
+| Fn + ↓ | Next year / 下一年 |
+| Fn + ESC | Return to today / 回到今天 |
 
 ## Requirements / 环境要求
 
