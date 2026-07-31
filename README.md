@@ -1,40 +1,45 @@
 # li-cale
 
-M5Stack Calendar Application.
+M5Stack Calendar Application for Cardputer.
 
-## Features
+Cardputer日历应用。
 
-- Display monthly calendar on M5Stack LCD screen
+## Features / 功能
+
+- Display monthly calendar on Cardputer LCD screen
 - Navigate between months and years using MatrixKeyboard
 - Highlight current day with red underline
 - Weekend days shown in orange
 
-## File Structure
+在Cardputer LCD屏幕上显示月历，通过矩阵键盘切换年月，当日日期红色下划线标注，周末橙色显示。
+
+## File Structure / 文件结构
 
 ```
-li/cale/calendar.py   # Main calendar application
+li/cale/calendar.py   # Main calendar application / 主日历程序
 ```
 
-## Controls
+## Controls / 按键说明
 
-| Key | Action |
-|-----|--------|
-| 180 | Previous month |
-| 183 | Next month |
-| 181 | Previous year |
-| 182 | Next year |
-| ESC | Return to today |
+| Key / 按键 | Action / 功能 |
+|------------|---------------|
+| 180 | Previous month / 上一月 |
+| 183 | Next month / 下一月 |
+| 181 | Previous year / 上一年 |
+| 182 | Next year / 下一年 |
+| ESC | Return to today / 回到今天 |
 
-## Requirements
+## Requirements / 环境要求
 
-- M5Stack device
-- M5Stack MicroPython firmware
-- MatrixKeyboard module
+- Cardputer 1.1
+- UIFlow2 firmware / UIFlow2 固件
 
-## Usage
+## Usage / 使用方法
 
-Upload `li/cale/calendar.py` to your M5Stack device and run it.
+Upload `li/cale/calendar.py` to your Cardputer and run it.
 
-## Tags
+将 `li/cale/calendar.py` 上传至 Cardputer 后运行。
 
-- V0.1 - Initial release
+## Tags / 版本标签
+
+- V0.1 - Initial release / 初始版本
